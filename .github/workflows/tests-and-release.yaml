@@ -2,7 +2,7 @@ name: Tests y release
 
 on:
   push:
-    branches: ['master']
+    branches: ['master', 'repetition1']
     tags: ['v*']
 
 permissions:
