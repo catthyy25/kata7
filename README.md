@@ -1,3 +1,5 @@
+# Kata 7
+
 ## Objetivo de la entrega
 El objetivo de esta entrega es practicar **DevOps con GitHub Actions**: automatizar la integración continua y la entrega continua de un proyecto Java. Cada vez que se sube código a GitHub, se ejecutan los tests automáticamente y 
 al subir un tag de versión, se empaquetan los JAR y se publican en una *release*.
